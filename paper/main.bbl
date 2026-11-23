@@ -1,0 +1,119 @@
+\begin{thebibliography}{22}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Bai et~al.(2025{\natexlab{a}})Bai, Cai, Chen, Chen, Chen, Cheng, Deng, Ding, Gao, Ge, Ge, Guo, Huang, Huang, Huang, Hui, Jiang, Li, Li, Li, Li, Lin, Lin, Liu, Liu, Liu, Liu, Liu, Liu, Lu, Luo, Lv, Men, Meng, Ren, Ren, Song, Sun, Tang, Tu, Wan, Wang, Wang, Wang, Wang, Xie, Xu, Xu, Xu, Yang, Yang, Yang, Yang, Yu, Zhang, Zhang, Zhang, Zheng, Zhong, Zhou, Zhou, Zhou, Zhu, and Zhu]{bai2025qwen3vl}
+Bai, S., Cai, Y., Chen, R., Chen, K., Chen, X., Cheng, Z., Deng, L., Ding, W., Gao, C., Ge, C., Ge, W., Guo, Z., Huang, Q., Huang, J., Huang, F., Hui, B., Jiang, S., Li, Z., Li, M., Li, M., Li, K., Lin, Z., Lin, J., Liu, X., Liu, J., Liu, C., Liu, Y., Liu, D., Liu, S., Lu, D., Luo, R., Lv, C., Men, R., Meng, L., Ren, X., Ren, X., Song, S., Sun, Y., Tang, J., Tu, J., Wan, J., Wang, P., Wang, P., Wang, Q., Wang, Y., Xie, T., Xu, Y., Xu, H., Xu, J., Yang, Z., Yang, M., Yang, J., Yang, A., Yu, B., Zhang, F., Zhang, H., Zhang, X., Zheng, B., Zhong, H., Zhou, J., Zhou, F., Zhou, J., Zhu, Y., and Zhu, K.
+\newblock {Qwen3-VL Technical Report}.
+\newblock \emph{arXiv preprint arXiv:2511.21631}, 2025{\natexlab{a}}.
+
+\bibitem[Bai et~al.(2025{\natexlab{b}})Bai, Chen, Liu, Wang, Ge, Song, Dang, Wang, Wang, Tang, Zhong, Zhu, Yang, Li, Wan, Wang, Ding, Fu, Xu, Ye, Zhang, Xie, Cheng, Zhang, Yang, Xu, and Lin]{bai2025qwen25vl}
+Bai, S., Chen, K., Liu, X., Wang, J., Ge, W., Song, S., Dang, K., Wang, P., Wang, S., Tang, J., Zhong, H., Zhu, Y., Yang, M., Li, Z., Wan, J., Wang, P., Ding, W., Fu, Z., Xu, Y., Ye, J., Zhang, X., Xie, T., Cheng, Z., Zhang, H., Yang, Z., Xu, H., and Lin, J.
+\newblock {Qwen2.5-VL Technical Report}.
+\newblock \emph{arXiv preprint arXiv:2502.13923}, 2025{\natexlab{b}}.
+
+\bibitem[Di et~al.(2025)Di, Yu, Zhang, Li, Zhong, Cheng, Li, He, Shu, and Jiang]{di2025rekv}
+Di, S., Yu, Z., Zhang, G., Li, H., Zhong, T., Cheng, H., Li, B., He, W., Shu, F., and Jiang, H.
+\newblock {Streaming Video Question-Answering with In-context Video KV-Cache Retrieval}.
+\newblock In \emph{{ICLR}}, 2025.
+
+\bibitem[Fu et~al.(2024)Fu, Dai, Luo, Li, Ren, Zhang, Wang, Zhou, Shen, Zhang, Chen, Li, Lin, Zhao, Li, Xu, Zheng, Chen, Shan, He, and Sun]{fu2024videomme}
+Fu, C., Dai, Y., Luo, Y., Li, L., Ren, S., Zhang, R., Wang, Z., Zhou, C., Shen, Y., Zhang, M., Chen, P., Li, Y., Lin, S., Zhao, S., Li, K., Xu, T., Zheng, X., Chen, E., Shan, C., He, R., and Sun, X.
+\newblock {Video-MME: The First-Ever Comprehensive Evaluation Benchmark of Multi-modal LLMs in Video Analysis}.
+\newblock \emph{arXiv preprint arXiv:2405.21075}, 2024.
+
+\bibitem[Gim et~al.(2024)Gim, Chen, Lee, Sarda, Khandelwal, and Zhong]{gim2024promptcache}
+Gim, I., Chen, G., Lee, S.-s., Sarda, N., Khandelwal, A., and Zhong, L.
+\newblock {Prompt Cache: Modular Attention Reuse for Low-Latency Inference}.
+\newblock In \emph{{MLSys}}, 2024.
+
+\bibitem[Hu et~al.(2024)Hu, Huang, Wang, Wang, Hu, Zhang, Feng, Chen, Shan, and Xie]{hu2024epic}
+Hu, J., Huang, W., Wang, W., Wang, H., Hu, T., Zhang, Q., Feng, H., Chen, X., Shan, Y., and Xie, T.
+\newblock {EPIC: Efficient Position-Independent Caching for Serving Large Language Models}.
+\newblock \emph{arXiv preprint arXiv:2410.15332}, 2024.
+
+\bibitem[Kwon et~al.(2023)Kwon, Li, Zhuang, Sheng, Zheng, Yu, Gonzalez, Zhang, and Stoica]{kwon2023pagedattention}
+Kwon, W., Li, Z., Zhuang, S., Sheng, Y., Zheng, L., Yu, C.~H., Gonzalez, J.~E., Zhang, H., and Stoica, I.
+\newblock {Efficient Memory Management for Large Language Model Serving with PagedAttention}.
+\newblock In \emph{{SOSP}}, 2023.
+
+\bibitem[Qin et~al.(2025)Qin, Liu, Liang, Shu, Yuan, Zhou, Xiao, Zhao, and Liu]{qin2025videoxl2}
+Qin, M., Liu, X., Liang, Z., Shu, Y., Yuan, H., Zhou, J., Xiao, S., Zhao, B., and Liu, Z.
+\newblock {Video-XL-2: Towards Very Long-Video Understanding Through Task-Aware KV Sparsification}.
+\newblock \emph{arXiv preprint arXiv:2506.19225}, 2025.
+
+\bibitem[Shao et~al.(2026)Shao, Shen, Yin, Li, Wang, Ivison, Poovendran, Lambert, Xiao, Lewis, Yih, Zettlemoyer, and Koh]{shao2026clm}
+Shao, R., Shen, S.~Z., Yin, J.~O., Li, Y., Wang, M., Ivison, H., Poovendran, R., Lambert, N., Xiao, T., Lewis, M., Yih, W.-t., Zettlemoyer, L., and Koh, P.~W.
+\newblock {Context Language Models}.
+\newblock \emph{arXiv preprint arXiv:2609.37725}, 2026.
+\newblock URL \url{https://github.com/facebookresearch/context-language-models}.
+
+\bibitem[Shu et~al.(2024)Shu, Liu, Zhang, Qin, Zhou, Liang, Huang, and Zhao]{shu2024videoxl}
+Shu, Y., Liu, Z., Zhang, P., Qin, M., Zhou, J., Liang, Z., Huang, T., and Zhao, B.
+\newblock {Video-XL: Extra-Long Vision Language Model for Hour-Scale Video Understanding}.
+\newblock \emph{arXiv preprint arXiv:2409.14485}, 2024.
+
+\bibitem[Su et~al.(2021)Su, Lu, Pan, Murtadha, Wen, and Liu]{su2021roformer}
+Su, J., Lu, Y., Pan, S., Murtadha, A., Wen, B., and Liu, Y.
+\newblock {RoFormer: Enhanced Transformer with Rotary Position Embedding}.
+\newblock \emph{arXiv preprint arXiv:2104.09864}, 2021.
+
+\bibitem[Wang et~al.(2024{\natexlab{a}})Wang, Bai, Tan, Wang, Fan, Bai, Chen, Liu, Wang, Ge, Fan, Dang, Du, Ren, Men, Liu, Zhou, Zhou, and Lin]{wang2024qwen2vl}
+Wang, P., Bai, S., Tan, S., Wang, S., Fan, Z., Bai, J., Chen, K., Liu, X., Wang, J., Ge, W., Fan, Y., Dang, K., Du, M., Ren, X., Men, R., Liu, D., Zhou, C., Zhou, J., and Lin, J.
+\newblock {Qwen2-VL: Enhancing Vision-Language Model's Perception of the World at Any Resolution}.
+\newblock \emph{arXiv preprint arXiv:2409.12191}, 2024{\natexlab{a}}.
+
+\bibitem[Wang et~al.(2024{\natexlab{b}})Wang, Zhang, Zohar, and Yeung-Levy]{wang2024videoagent}
+Wang, X., Zhang, Y., Zohar, O., and Yeung-Levy, S.
+\newblock {VideoAgent: Long-form Video Understanding with Large Language Model as Agent}.
+\newblock \emph{arXiv preprint arXiv:2403.10517}, 2024{\natexlab{b}}.
+
+\bibitem[Wang et~al.(2025)Wang, Yu, Stengel-Eskin, Yoon, Cheng, Bertasius, and Bansal]{wang2025videotree}
+Wang, Z., Yu, S., Stengel-Eskin, E., Yoon, J., Cheng, F., Bertasius, G., and Bansal, M.
+\newblock {VideoTree: Adaptive Tree-based Video Representation for LLM Reasoning on Long Videos}.
+\newblock In \emph{{CVPR}}, 2025.
+
+\bibitem[Wu et~al.(2024)Wu, Li, Chen, and Li]{wu2024longvideobench}
+Wu, H., Li, D., Chen, B., and Li, J.
+\newblock {LongVideoBench: A Benchmark for Long-context Interleaved Video-Language Understanding}.
+\newblock \emph{arXiv preprint arXiv:2407.15754}, 2024.
+
+\bibitem[Xiao et~al.(2024)Xiao, Tian, Chen, Han, and Lewis]{xiao2024streamingllm}
+Xiao, G., Tian, Y., Chen, B., Han, S., and Lewis, M.
+\newblock {Efficient Streaming Language Models with Attention Sinks}.
+\newblock In \emph{{ICLR}}, 2024.
+
+\bibitem[Xu et~al.(2026)Xu, Xiao, Chen, He, Lu, and Han]{xu2026streamingvlm}
+Xu, R., Xiao, G., Chen, Y., He, L., Lu, Y., and Han, S.
+\newblock {StreamingVLM: Real-Time Understanding for Infinite Video Streams}.
+\newblock In \emph{{ICLR}}, 2026.
+
+\bibitem[Yao et~al.(2024)Yao, Li, Liu, Ray, Cheng, Zhang, Du, Lu, and Jiang]{yao2024cacheblend}
+Yao, J., Li, H., Liu, Y., Ray, S., Cheng, Y., Zhang, Q., Du, K., Lu, S., and Jiang, J.
+\newblock {CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion}.
+\newblock \emph{arXiv preprint arXiv:2405.16444}, 2024.
+
+\bibitem[Zhang et~al.(2024)Zhang, Zhang, Li, Zeng, Yang, Zhang, Wang, Tan, Li, and Liu]{zhang2024longva}
+Zhang, P., Zhang, K., Li, B., Zeng, G., Yang, J., Zhang, Y., Wang, Z., Tan, H., Li, C., and Liu, Z.
+\newblock {Long Context Transfer from Language to Vision}.
+\newblock \emph{arXiv preprint arXiv:2406.16852}, 2024.
+
+\bibitem[Zhang et~al.(2025)Zhang, Jia, Guo, Li, Li, Li, and Lu]{zhang2025deepvideodiscovery}
+Zhang, X., Jia, Z., Guo, Z., Li, J., Li, B., Li, H., and Lu, Y.
+\newblock {Deep Video Discovery: Agentic Search with Tool Use for Long-form Video Understanding}.
+\newblock In \emph{{NeurIPS}}, 2025.
+
+\bibitem[Zheng et~al.(2023)Zheng, Yin, Xie, Sun, Huang, Yu, Cao, Kozyrakis, Stoica, Gonzalez, Barrett, and Sheng]{zheng2023sglang}
+Zheng, L., Yin, L., Xie, Z., Sun, C., Huang, J., Yu, C.~H., Cao, S., Kozyrakis, C., Stoica, I., Gonzalez, J.~E., Barrett, C., and Sheng, Y.
+\newblock {SGLang: Efficient Execution of Structured Language Model Programs}.
+\newblock \emph{arXiv preprint arXiv:2312.07104}, 2023.
+
+\bibitem[Zhou et~al.(2024)Zhou, Shu, Zhao, Wu, Liang, Xiao, Qin, Yang, Xiong, Zhang, Huang, and Liu]{zhou2024mlvu}
+Zhou, J., Shu, Y., Zhao, B., Wu, B., Liang, Z., Xiao, S., Qin, M., Yang, X., Xiong, Y., Zhang, B., Huang, T., and Liu, Z.
+\newblock {MLVU: Benchmarking Multi-task Long Video Understanding}.
+\newblock \emph{arXiv preprint arXiv:2406.04264}, 2024.
+
+\end{thebibliography}

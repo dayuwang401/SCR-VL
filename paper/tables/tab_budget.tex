@@ -1,0 +1,17 @@
+\begin{tabular}{lrrrr}
+\toprule
+Initial frames / segment & \multicolumn{2}{c}{8 (32K budget)} & \multicolumn{2}{c}{16 (64K budget)} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+ & acc. (\%) & rebuild tok. & acc. (\%) & rebuild tok. \\
+\midrule
+initial context & -- & 23{,}549 & -- & 46{,}077 \\
+uniform (no edit) & 52.2\,{\scriptsize[49,56]} & -- & 63.1\,{\scriptsize[60,67]} & -- \\
+edit + full recompute & 49.6\,{\scriptsize[46,53]} & 17{,}361 & 53.9\,{\scriptsize[50,57]} & 29{,}511 \\
+edit + prefix reuse & 49.6\,{\scriptsize[46,53]} & 16{,}571 & 54.2\,{\scriptsize[51,58]} & 28{,}031 \\
+edit + SCR-VL (ours) & 50.7\,{\scriptsize[47,54]} & 12{,}191 & 56.1\,{\scriptsize[52,60]} & 19{,}409 \\
+oracle edit + full & 96.9\,{\scriptsize[96,98]} & 14{,}455 & 100.0\,{\scriptsize[100,100]} & 28{,}317 \\
+oracle edit + SCR-VL & 96.9\,{\scriptsize[96,98]} & 9{,}281 & 100.0\,{\scriptsize[100,100]} & 18{,}215 \\
+needle sampled initially & 37.1 & & 67.8 & \\
+selection hits needle & 29.2 & & 7.5 & \\
+\bottomrule
+\end{tabular}

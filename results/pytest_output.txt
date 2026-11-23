@@ -1,0 +1,9 @@
+collecting ... collected 5 items
+
+tests/test_correctness.py::test_position_consistency PASSED              [ 20%]
+tests/test_correctness.py::test_layer0_exact PASSED                      [ 40%]
+tests/test_correctness.py::test_no_edit_equivalence PASSED               [ 60%]
+tests/test_correctness.py::test_prefix_exact PASSED                      [ 80%]
+tests/test_correctness.py::test_delete_tail_scr_equals_prefix PASSED     [100%]
+
+============================== 5 passed in 19.29s ==============================

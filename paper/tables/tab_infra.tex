@@ -1,0 +1,14 @@
+\begin{tabular}{lrrrrrrrr}
+\toprule
+ & prefill & TFLOPs & \multicolumn{2}{c}{SDPA} & \multicolumn{2}{c}{FlashAttention-2} & probe & probe \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Rebuild path & saving & saving & latency (s) & speedup & latency (s) & speedup & KL & argmax agree \\
+\midrule
+full recompute & 0\% & 0\% & 7.22 & 1.00 & 3.49 & 1.00 & 0 & 100.0\% \\
+prefix reuse & 4\% & 4\% & 8.14 & 0.89 & 3.37 & 1.04 & 0.0012 & 98.8\% \\
+SCR-VL, $K{=}3$ & 17\% & 26\% & 4.62 & 1.56 & -- & -- & 0.0031 & 98.7\% \\
+SCR-VL, $K{=}6$ (default) & 30\% & 36\% & 4.29 & 1.68 & 1.90 & 1.84 & 0.0081 & 97.8\% \\
+SCR-VL, $K{=}12$ & 55\% & 57\% & 3.78 & 1.91 & -- & -- & 0.0210 & 95.1\% \\
+SCR-VL, all survivors & 63\% & 63\% & 3.65 & 1.98 & 1.52 & 2.29 & 0.0242 & 94.9\% \\
+\bottomrule
+\end{tabular}

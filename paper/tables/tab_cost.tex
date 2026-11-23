@@ -1,0 +1,15 @@
+\begin{tabular}{lrrrrrrr}
+\toprule
+Rebuild path & prefill & moved & ViT & TFLOPs & latency & LLM-only & mem \\
+ & tokens & tokens & frames & & (s) & (s) & (GB) \\
+\midrule
+initial context & 23{,}549 & -- & 256 & 592 & 8.86 & 2.14 & 20.8 \\
+\midrule
+full recompute & 17{,}361 & 0 & 190 & 416 & 7.20 & 1.46 & 20.1 \\
+prefix reuse & 16{,}571 & 0 & 182 & 399 & 8.09 & 2.56 & 21.5 \\
+SCR-VL & 12{,}191 & 4{,}380 & 70 & 263 & 4.26 & 1.67 & 19.7 \\
+\midrule
+oracle full & 14{,}455 & 0 & 158 & 337 & 5.67 & 1.18 & 20.5 \\
+oracle SCR-VL & 9{,}281 & 4{,}398 & 34 & 186 & 2.42 & 1.16 & 19.2 \\
+\bottomrule
+\end{tabular}

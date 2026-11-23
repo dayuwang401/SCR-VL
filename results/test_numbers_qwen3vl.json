@@ -1,0 +1,33 @@
+{
+ "position_consistency": {
+  "segments_checked": 19,
+  "survivor_deltas": [
+   0,
+   144,
+   70,
+   -6,
+   -82,
+   -159
+  ]
+ },
+ "layer0_key": {
+  "n_segments": 5,
+  "max_abs_err": 0.25,
+  "max_rel_err": 0.0007225211593322456,
+  "rel_err_without_shift_min": 0.06772754341363907,
+  "max_abs_key": 249.0
+ },
+ "no_edit_scr_vs_full": {
+  "kl": 0.00017157586989924312,
+  "top1_same": true,
+  "max_abs_logit": 0.1875
+ },
+ "prefix_vs_full": {
+  "kl": -1.250935266483566e-08,
+  "top1_same": true,
+  "max_abs_logit": 0.5
+ },
+ "delete_tail_scr_vs_prefix": {
+  "max_abs_logit": 0.0
+ }
+}

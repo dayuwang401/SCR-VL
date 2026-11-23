@@ -1,0 +1,12 @@
+\begin{tabular}{lrrrrrrr}
+\toprule
+Rebuild path & prefill & moved & ViT & TFLOPs & latency & LLM-only & mem \\
+ & tokens & tokens & frames & & (s) & (s) & (GB) \\
+\midrule
+initial context & 19{,}461 & -- & 256 & 472 & 7.68 & 1.70 & 20.0 \\
+\midrule
+full recompute & 14{,}800 & 0 & 197 & 346 & 6.30 & 1.21 & 19.4 \\
+prefix reuse & 13{,}502 & 0 & 180 & 317 & 6.59 & 1.90 & 20.4 \\
+SCR-VL & 10{,}013 & 3{,}489 & 71 & 211 & 3.46 & 1.31 & 19.1 \\
+\bottomrule
+\end{tabular}

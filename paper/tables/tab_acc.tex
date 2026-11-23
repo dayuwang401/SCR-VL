@@ -1,0 +1,16 @@
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{4}{c}{V-NIAH (haystack length)} & Video-MME & LongVideoBench \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-6}\cmidrule(lr){7-7}
+Condition & 20 min & 40 min & 60 min & all & long & $\geq$20 min \\
+ & ($n$=240) & ($n$=240) & ($n$=240) & ($n$=720) & ($n$=180) & ($n$=276) \\
+\midrule
+uniform (no edit) & 70.8\,{\scriptsize[65,77]} & 47.1\,{\scriptsize[41,53]} & 38.8\,{\scriptsize[33,45]} & 52.2\,{\scriptsize[49,56]} & 55.6\,{\scriptsize[48,63]} & 56.2\,{\scriptsize[51,62]} \\
+edit + full recompute & 70.4\,{\scriptsize[65,76]} & 42.1\,{\scriptsize[36,48]} & 36.2\,{\scriptsize[30,42]} & 49.6\,{\scriptsize[46,53]} & 53.9\,{\scriptsize[46,61]} & 55.4\,{\scriptsize[49,62]} \\
+edit + prefix reuse & 70.4\,{\scriptsize[65,76]} & 42.5\,{\scriptsize[37,49]} & 35.8\,{\scriptsize[30,42]} & 49.6\,{\scriptsize[46,53]} & 54.4\,{\scriptsize[47,62]} & 56.2\,{\scriptsize[50,62]} \\
+edit + SCR-VL (ours) & 71.2\,{\scriptsize[66,77]} & 44.2\,{\scriptsize[38,50]} & 36.7\,{\scriptsize[30,42]} & 50.7\,{\scriptsize[47,54]} & 54.4\,{\scriptsize[47,62]} & 55.1\,{\scriptsize[49,61]} \\
+\midrule
+oracle edit + full & 100.0\,{\scriptsize[100,100]} & 99.2\,{\scriptsize[98,100]} & 91.7\,{\scriptsize[88,95]} & 96.9\,{\scriptsize[96,98]} & -- & -- \\
+oracle edit + SCR-VL & 100.0\,{\scriptsize[100,100]} & 99.2\,{\scriptsize[98,100]} & 91.7\,{\scriptsize[88,95]} & 96.9\,{\scriptsize[96,98]} & -- & -- \\
+\bottomrule
+\end{tabular}

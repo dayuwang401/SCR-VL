@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Editable Video Context: Mid-Context KV-Cache Reuse for Context-Managing Video LLMs"
+authors:
+  - family-names: Wang
+    given-names: Dayu
+    affiliation: "Nanyang Technological University; Baidu Inc."
+license: Apache-2.0
+repository-code: "https://github.com/dayuwang401/Editable-Video-Context"
+preferred-citation:
+  type: article
+  title: "Editable Video Context: Mid-Context KV-Cache Reuse for Context-Managing Video LLMs"
+  authors:
+    - family-names: Wang
+      given-names: Dayu
+  journal: "arXiv preprint arXiv:2611.18718"
+  year: 2026
+  doi: "10.48550/arXiv.2611.18718"
+  url: "https://arxiv.org/abs/2611.18718"

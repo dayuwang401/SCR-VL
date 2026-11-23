@@ -1,0 +1,20 @@
+data/
+models/
+.venvs/
+__pycache__/
+*.pyc
+core.*
+.pytest_cache/
+# per-question records and run directories are not released (Video-MME / LongVideoBench terms)
+results/*.jsonl
+results/*.log
+results/logs/
+results/traces/
+results/runs/*/
+results/summary.txt
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.blg
+paper/arxiv/
+paper/arxiv.zip
