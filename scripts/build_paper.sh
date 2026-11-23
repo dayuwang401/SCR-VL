@@ -10,6 +10,7 @@ if [ -z "$SKIP_RESULTS" ]; then
   $PY scripts/make_tables.py > /dev/null
   $PY scripts/make_figures.py
   $PY scripts/make_overview.py
+  $PY scripts/make_teaser.py
 fi
 PYZ=${PY:-python3}
 cd paper

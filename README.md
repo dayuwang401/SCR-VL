@@ -1,11 +1,23 @@
-# Editable Video Context: Mid-Context KV-Cache Reuse for Context-Managing Video LLMs
+# SCR-VL: Editable Video Context with Mid-Context KV-Cache Reuse
 
 [![arXiv](https://img.shields.io/badge/arXiv-2611.18718-b31b1b.svg)](https://arxiv.org/abs/2611.18718)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
+Edit the middle of a long-video context and rebuild its KV cache **1.7–1.8x faster** than full recomputation (up to
+2.3x when every surviving segment is relocated), with the same answer on **96–97%** of questions on Qwen2.5-VL-7B.
+Also tested on Qwen3-VL-8B Instruct and Thinking.
+
+![SCR-VL results](docs/fig_teaser.png)
+
+*(a) Rebuild latency after a mid-context edit on Qwen2.5-VL-7B, full recomputation vs. SCR-VL; "agree" is how often
+both give the same answer. (b) Relocating more surviving segments saves more compute at a higher divergence from full
+recomputation (90-question answer-free study).*
+
 Code and aggregated results for the paper [*Editable Video Context: Mid-Context KV-Cache Reuse for Context-Managing
 Video LLMs*](https://arxiv.org/abs/2611.18718) (Dayu Wang, NTU and Baidu). The paper PDF built from this repository is
 [`paper/main.pdf`](paper/main.pdf).
+
+## How it works
 
 A long video is held in the context as a list of timestamped segments. The model watches a sparse version, names the
 segments it needs, and the context is edited in the middle: those segments are re-decoded at 4x frame rate and others
@@ -49,7 +61,7 @@ Python 3.10, PyTorch 2.7 (CUDA 12.6 wheels), one 80 GB GPU for the 7–8B models
 Qwen2.5-VL and Qwen3-VL require different transformers versions.
 
 ```bash
-git clone https://github.com/dayuwang401/Editable-Video-Context && cd Editable-Video-Context
+git clone https://github.com/dayuwang401/SCR-VL && cd SCR-VL
 python3.10 -m venv .venvs/vctx  && .venvs/vctx/bin/pip install -r env/requirements_vctx.txt    # Qwen2.5-VL, transformers 4.51.3
 python3.10 -m venv .venvs/vctx3 && .venvs/vctx3/bin/pip install -r env/requirements_vctx3.txt  # Qwen3-VL, transformers 4.57.1
 # optional, for the FlashAttention-2 runs: pip install flash-attn==2.8.0.post2 --no-build-isolation

@@ -6,7 +6,7 @@ authors:
     given-names: Dayu
     affiliation: "Nanyang Technological University; Baidu Inc."
 license: Apache-2.0
-repository-code: "https://github.com/dayuwang401/Editable-Video-Context"
+repository-code: "https://github.com/dayuwang401/SCR-VL"
 preferred-citation:
   type: article
   title: "Editable Video Context: Mid-Context KV-Cache Reuse for Context-Managing Video LLMs"
