@@ -14,7 +14,8 @@ both give the same answer. (b) Relocating more surviving segments saves more com
 recomputation (90-question answer-free study).*
 
 Code and aggregated results for the paper [*Editable Video Context: Mid-Context KV-Cache Reuse for Context-Managing
-Video LLMs*](https://arxiv.org/abs/2611.18718) (Dayu Wang, NTU and Baidu). The paper PDF built from this repository is
+Video LLMs*](https://arxiv.org/abs/2611.18718) by Dayu Wang\* (NTU, Baidu) and Shasha Xu\* (PKU), \*equal
+contribution. The paper PDF built from this repository is
 [`paper/main.pdf`](paper/main.pdf).
 
 ## How it works
@@ -199,7 +200,7 @@ Per-question records are not released, because they contain Video-MME and LongVi
 ```bibtex
 @article{wang2026editable,
   title   = {Editable Video Context: Mid-Context KV-Cache Reuse for Context-Managing Video LLMs},
-  author  = {Wang, Dayu},
+  author  = {Wang, Dayu and Xu, Shasha},
   journal = {arXiv preprint arXiv:2611.18718},
   year    = {2026}
 }

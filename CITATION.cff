@@ -5,6 +5,9 @@ authors:
   - family-names: Wang
     given-names: Dayu
     affiliation: "Nanyang Technological University; Baidu Inc."
+  - family-names: Xu
+    given-names: Shasha
+    affiliation: "Peking University"
 license: Apache-2.0
 repository-code: "https://github.com/dayuwang401/SCR-VL"
 preferred-citation:
@@ -13,6 +16,8 @@ preferred-citation:
   authors:
     - family-names: Wang
       given-names: Dayu
+    - family-names: Xu
+      given-names: Shasha
   journal: "arXiv preprint arXiv:2611.18718"
   year: 2026
   doi: "10.48550/arXiv.2611.18718"
