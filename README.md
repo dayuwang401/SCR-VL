@@ -5,7 +5,9 @@
 
 Edit the middle of a long-video context and rebuild its KV cache **1.7–1.8x faster** than full recomputation (up to
 2.3x when every surviving segment is relocated), with the same answer on **96–97%** of questions on Qwen2.5-VL-7B.
-Also tested on Qwen3-VL-8B Instruct and Thinking.
+Also tested on Qwen3-VL-8B Instruct and Thinking. A vLLM 0.34 port ([`vllm_plugin/`](vllm_plugin/)) cuts the
+time to first token after an edit by 1.5–1.7x against a full prefill on the same engine (see
+[Serving with vLLM](#serving-with-vllm)).
 
 ![SCR-VL results](docs/fig_teaser.png)
 
@@ -181,6 +183,48 @@ python -m vctx.cli summarize
   `full`, `prefix`, `scr`, `scr_all`, and boundary-repair and ordering variants (`scr_tailrepair`, `scr_visrepair`,
   `scr_vistail`, `scr_protect`, `scr_early`, `scr_late`, `scr_small`).
 
+## Serving with vLLM
+
+[`vllm_plugin/`](vllm_plugin/) runs SCR-VL inside stock vLLM 0.34.0 through `--scheduler-cls` and a KV connector,
+without patching vLLM. Install, configuration and environment variables are in
+[`vllm_plugin/README.md`](vllm_plugin/README.md). In short:
+
+```bash
+python3.12 -m venv .venvs/vllm && .venvs/vllm/bin/pip install vllm==0.34.0 matplotlib pandas
+.venvs/vllm/bin/pip install -e vllm_plugin && export PYTHONPATH=$PWD
+.venvs/vllm/bin/python vllm_plugin/scripts/verify_install.py        # VERIFY OK
+python -m scr_vl_vllm --model Qwen/Qwen2.5-VL-7B-Instruct --port 10000   # OpenAI server; or vllm.LLM(...) offline
+```
+
+```python
+LLM(model=path, block_size=16, enable_prefix_caching=False, limit_mm_per_prompt={"video": 40},
+    scheduler_cls="scr_vl_vllm.scheduler.SCRScheduler",
+    kv_transfer_config={"kv_connector": "SCRConnector",
+                        "kv_connector_module_path": "scr_vl_vllm.connector", "kv_role": "kv_both"})
+SamplingParams(..., extra_args={"scr_session": "<conversation id>"})   # server: "vllm_xargs": {"scr_session": ...}
+```
+
+**Speed.** Turn-2 time to first token after a mid-context edit (32 × 8-frame V-NIAH segments; 1–3 segments densified
+to 16 frames, the other even segments deleted; `SCRVL_K=6`), one request at a time on one A800-80GB, median of 12
+cases, `vllm_plugin/scripts/bench_speedup.py`. *Engine* is GPU time from scheduling to the first token; *wall* adds
+CPU-side input processing. *Full prefill* is the same edited prompt in a fresh session on the same SCR engine, so it
+shares the warm vision-encoder cache and isolates the LLM-side saving; *prefix caching* is stock vLLM APC (reuse up to
+the first edited token); *no reuse* is stock vLLM.
+
+| Model | Turn-2 tokens | SCR-VL engine / wall | Full prefill | Prefix caching | No reuse |
+|---|---|---|---|---|---|
+| Qwen2.5-VL-7B | 13,955 | 0.665 s / 0.740 s | 0.990 s (**1.49x**) / 1.001 s | 1.073 s (1.61x) / 1.128 s | 1.553 s (2.34x) / 1.839 s |
+| Qwen3-VL-8B-Instruct | 11,884 | 0.560 s / 0.642 s | 0.976 s (**1.74x**) / 0.991 s | 0.964 s (1.72x) / 1.030 s | 1.178 s (2.10x) / 1.482 s |
+
+Speed-ups are on engine time; the wall-clock ratios are 1.35x / 1.52x / 2.49x and 1.54x / 1.60x / 2.31x.
+
+**Fidelity.** On the real pipeline (model-chosen edit, policy v0; 4 questions per benchmark, 8 sampled trajectories
+each at T = 0.7, SCR and session-less full prefill run with the same seed), the sampled answers agree on 95.8%
+(Qwen2.5-VL-7B), 100% (Qwen3-VL-8B-Instruct) and 99.0% (Qwen3-VL-8B-Thinking, empty think block) of trajectories;
+the median KL of the first answer token is 6.4e-3, 4.5e-5 and 2.8e-4. SCR was engaged (KL > 0, no fallback) on 95, 91
+and 94 of 96 trajectories. With thinking enabled the long sampled reasoning amplifies bf16-level differences and
+agreement drops to 83% at a first-token KL of 1.1e-4. These are smoke-scale numbers; full-set pass@k is in progress.
+
 ## Layout
 
 ```
@@ -191,6 +235,7 @@ scripts/         experiment entry points, summary/table/figure generators, build
 results/         summary.csv, infra-eval leaderboard, correctness-test numbers, environment record
 paper/           LaTeX source; every number is a macro in paper/numbers.tex generated from results/
 docs/infra/      rebuild-track guide and the answer-free evaluation protocol
+vllm_plugin/     vLLM 0.34 port: scr_vl_vllm/ (scheduler, KV connector, M-RoPE re-rotation), scripts/, tests/
 ```
 
 Per-question records are not released, because they contain Video-MME and LongVideoBench questions and answers.
